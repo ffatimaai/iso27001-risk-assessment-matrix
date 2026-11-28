@@ -1,0 +1,6 @@
+Risk_ID,Asset_or_System,Threat_Scenario,Likelihood_1_to_5,Impact_1_to_5,Risk_Score,Risk_Level,ISO_27001_Control_Focus,Treatment_Strategy
+RSK-01,SSH & Admin Access,Repeated brute-force password attempts on privileged accounts,4,4,16,High,A.5.15 Access control & A.8.5 Secure authentication,Mitigate (Enforce MFA & rate limiting)
+RSK-02,Authentication Logs,Insufficient log retention or monitoring of failed login events,3,4,12,Medium,A.8.15 Logging & A.8.16 Monitoring activities,Mitigate (Centralize logs & alert thresholds)
+RSK-03,Internal Network Services,Unnecessary open TCP ports exposing legacy services,3,4,12,Medium,A.8.20 Networks security & A.8.9 Configuration management,Mitigate (Close unused ports & harden configs)
+RSK-04,Sensitive User Data,Unencrypted data transfer or weak key management,2,5,10,Medium,A.8.24 Use of cryptography,Mitigate (Enforce TLS & key rotation)
+RSK-05,Third-Party Integrations,Over-privileged API tokens or vendor access sprawl,3,4,12,Medium,A.5.19 Information security in supplier relationships,Mitigate (Least privilege & periodic review)
